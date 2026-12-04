@@ -38,8 +38,10 @@
   <a href="#planned-features">Planned features</a> ·
   <a href="#building-instructions">Building</a>
 </p>
-
-<h1 >Arduino UNO</h1>
+<h2 align="center" >
+  ...
+</h2>
+<h2 >Arduino UNO</h2>
 
 <p>
   <b>Este projeto foi desenvolvido integralmente utilizando a plataforma Arduino Uno, com a integração de seus respectivos componentes eletrônicos, módulos e drivers. O sistema foi programado para controlar e executar uma sequência de acionamentos, permitindo a comunicação entre os componentes e o gerenciamento das diferentes etapas de funcionamento.
@@ -50,3 +52,18 @@ A implementação utiliza o Arduino Uno como unidade central de controle, sendo 
 <p align="center">
   <img src="https://m.media-amazon.com/images/I/71ok6q+8tEL.jpg" " width="1000">
 </p>
+
+
+## Infrestutura
+
+Lista de todos os componentes usados
+
+| Driver | Função |
+|---|---|
+| Digital LM393 | Módulo Detector Sensor De Som Palmas Para Arduino Pic Instituto |
+| DFPlayer Mini | Módulo Mp3 Dfplayer |
+| RGB P9813 | Driver Controlador RGB  |
+| RF-5050-2m-USB-5V | Fita Led RGB |
+| Switch Blue | Botão Mecânico |
+
+<sub>A brush made from another app's file keeps its look as closely as ProCraft's engine allows; a plugin engine draws it the way that app does. Plugins are off until you turn them on in Prefs › Plugins.</sub>
