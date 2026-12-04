@@ -39,4 +39,14 @@
   <a href="#building-instructions">Building</a>
 </p>
 
-<br>
+<h1 >Arduino UNO</h1>
+
+<p>
+  <b>Este projeto foi desenvolvido integralmente utilizando a plataforma Arduino Uno, com a integração de seus respectivos componentes eletrônicos, módulos e drivers. O sistema foi programado para controlar e executar uma sequência de acionamentos, permitindo a comunicação entre os componentes e o gerenciamento das diferentes etapas de funcionamento.
+
+A implementação utiliza o Arduino Uno como unidade central de controle, sendo responsável pelo processamento dos comandos e pela coordenação dos dispositivos conectadosa.
+</p>
+
+<p align="center">
+  <img src="https://m.media-amazon.com/images/I/71ok6q+8tEL.jpg" " width="1000">
+</p>
