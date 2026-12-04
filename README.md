@@ -2,17 +2,16 @@
   <img src="Imagens/ICON-capa.png" " width="1000">
 </p>
 
-<h1 align="center">ProCraft</h1>
+<h1 align="center">TANGIVEL - Projeto de Instalação Imersiva</h1>
 
 <p align="center">
-  <b>An open-source painting app for Android tablets, Windows and Linux, with its own Rust engine and GPU renderer: a Kotlin/Jetpack Compose UI on Android, the same interface in egui on the desktop.</b><br>
-  Pressure-sensitive brushes, layers with blend modes, adjustments, selection and transform, animation and 3D painting, written from scratch.
+  <b>Uma instalação imersiva e interativa, construída a partir de artefatos desenvolvidos com arduino que convide os visitantes a elaborar, por meio da manipulação dos artefatos expositivos e da escuta das respostas sonoras e visuais ou luminosas que eles emitem. É uma experiência sensorial própria e, ao mesmo tempo, atravessada pelos vestígios de percepções anteriores, sendo capaz de moldar o que será encontrado pelos próximos visitantes com o intuito de gerar uma miscelânea de sensações despertadas durante a passagem pelo ambiente. Esta instalação contará com  seis artefatos projetados com diferentes conceitos, funções e parâmetros voltados à sensibilidade da experiência.
 </p>
 
 <p align="center">
-  <a href="https://github.com/bearcraft-studios/procraft/releases"><img src="https://raw.githubusercontent.com/Kunzisoft/Github-badge/main/get-it-on-github.png" alt="Get it on GitHub" height="60"></a>
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/bearcraft-studios/procraft"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="60"></a>
-  <a href="https://discord.gg/gypGes3Uca"><img src="docs/images/discord-badge.svg" alt="Join us on Discord" height="60"></a>
+  <a href="https://github.com/bearcraft-studios/procraft/releases"><img src="https://raw.githubusercontent.com/Kunzisoft/Github-badge/main/get-it-on-github.png" height="65"></a>
+  <a href="https://github.com/bearcraft-studios/procraft/releases"><img src="https://logospng.org/download/c-plus-plus/c-plus-plus-1024.png" height="60"></a>
+  <a href="https://github.com/bearcraft-studios/procraft/releases"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arduino_IDE_logo.svg/960px-Arduino_IDE_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="60"></a>
 </p>
 
 <p align="center">
@@ -28,7 +27,7 @@
 </p>
 
 <p align="center">
-  <sub>From <a href="https://github.com/bearcraft-studios/procraft/releases">Releases</a>: Android tablets take the <code>arm64.apk</code> (the <code>legacy-armeabi-v7a.apk</code> is only for older 32-bit tablets), or Obtainium, for updates; Windows the <code>windows-x64</code> <code>.msi</code> installer or portable <code>.zip</code> (the <code>windows-arm64</code> ones are only for ARM laptops, such as Snapdragon ones: any other PC says "This app can't run on your PC"); Linux the <code>.AppImage</code>, the <code>.deb</code> or the <code>.tar.gz</code> (videos and PDFs there use the system's <code>ffmpeg</code> and <code>poppler-utils</code>); iPads the <code>ipados-unsigned.ipa</code>, with a sideloading tool (<a href="#installing-on-an-ipad">how</a>).</sub>
+  <sub>is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.</sub>
 </p>
 
 <p align="center">
