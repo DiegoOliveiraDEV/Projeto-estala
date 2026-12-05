@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bearcraft-studios/procraft/releases"><img src="https://raw.githubusercontent.com/Kunzisoft/Github-badge/main/get-it-on-github.png" height="65"></a>
-  <a href="https://github.com/bearcraft-studios/procraft/releases"><img src="https://logospng.org/download/c-plus-plus/c-plus-plus-1024.png" height="60"></a>
-  <a href="https://github.com/bearcraft-studios/procraft/releases"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arduino_IDE_logo.svg/960px-Arduino_IDE_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="60"></a>
+  <a href="https://github.com/DiegoOliveiraDEV/Tangivel.git"><img src="https://raw.githubusercontent.com/Kunzisoft/Github-badge/main/get-it-on-github.png" height="65"></a>
+  <a href="https://github.com/DiegoOliveiraDEV/Tangivel.git"><img src="https://logospng.org/download/c-plus-plus/c-plus-plus-1024.png" height="60"></a>
+  <a href="https://github.com/DiegoOliveiraDEV/Tangivel.git"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arduino_IDE_logo.svg/960px-Arduino_IDE_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="60"></a>
 </p>
 
 <p align="center">
