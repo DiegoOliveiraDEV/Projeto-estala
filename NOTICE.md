@@ -1,14 +1,12 @@
 <p align="center">
+Tangível
+Copyright 2026 TANGIVEL
 
- Tangível
-Copyright 2026 [Nome do Grupo]
-
-Desenvolvido originalmente por Tangivel ([Instituição/Laboratório, se houver]).
+Desenvolvido originalmente por Grupo Tangível.
 
 Equipe e Autoria:
-- [Nome Integrante 1]
-- [Nome Integrante 2]
-- [Nome Integrante 3]
-Coordenação / Orientação: [Nome, se aplicável]
-
+- Diego
+- Carlos
+  
+Coordenação / Orientação: Gilson Oliveira Barreto
 </p>
