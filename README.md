@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
+  <a href="Objeto de Vozes/Vozes.ino"><img src="Objeto de Luz/ObjLuzes.ino" height="30"></a>
   <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
   <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
   <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
