@@ -15,7 +15,11 @@
 </p>
 
 <p align="center">
-  <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="60"></a>
+  <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
+  <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
+  <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
+  <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
+  <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
 </p>
 
 <p align="center">
