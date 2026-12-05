@@ -27,10 +27,10 @@
 </p>
 
 <p align="center">
-  <a href="# arduino-uno">Arduino UNO</a> ·
-  <a href="# infrestutura">Infrestutura</a> ·
-  <a href="# montagem">Montagem</a> ·
-  <a href="# bibliotecas-utilizadas">Bibliotecas Utilizadas</a> ·
+  <a href="#arduino-uno">Arduino UNO</a> ·
+  <a href="#infrestutura">Infrestutura</a> ·
+  <a href="#montagem">Montagem</a> ·
+  <a href="#bibliotecas-utilizadas">Bibliotecas Utilizadas</a> ·
 </p>
 <h4 align="center" >
   ...
