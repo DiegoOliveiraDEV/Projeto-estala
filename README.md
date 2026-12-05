@@ -30,7 +30,7 @@
 </p>
 
 <p align="center">
-  <a href="#painting">Painting</a> ·
+  <a href="#Arduino UNO">Arduino UNO</a> ·
   <a href="#layers-and-colour">Layers &amp; colour</a> ·
   <a href="#adjustments-and-transform">Adjustments &amp; transform</a> ·
   <a href="#actions">Actions</a> ·
