@@ -58,12 +58,44 @@ A implementação utiliza o Arduino Uno como unidade central de controle, sendo 
 
 Lista de todos os componentes usados
 
-| Driver | Função |
-|---|---|
-| Digital LM393 | Módulo Detector Sensor De Som Palmas Para Arduino Pic Instituto |
-| DFPlayer Mini | Módulo Mp3 Dfplayer |
-| RGB P9813 | Driver Controlador RGB  |
-| RF-5050-2m-USB-5V | Fita Led RGB |
-| Switch Blue | Botão Mecânico |
+| Componente | Tipo | Função |
+|---|---|---|
+| Arduino Uno | Placa microcontroladora | Controla e coordena o sistema |
+| LM393 | Módulo sensor de som | Detecta sons, como palmas |
+| DFPlayer Mini | Módulo MP3 | Reproduz os arquivos de áudio |
+| P9813 | Driver RGB | Controla as cores da iluminação |
+| RF-5050-2m-USB-5V | Fita LED RGB (2 m, 5 V) | Produz a resposta luminosa |
+| Switch Blue | Botão mecânico | Entrada acionada pelo usurario |
 
 <sub>A brush made from another app's file keeps its look as closely as ProCraft's engine allows; a plugin engine draws it the way that app does. Plugins are off until you turn them on in Prefs › Plugins.</sub>
+
+<h2 align="center" >
+  ...
+</h2>
+<h2 >Montagem</h2>
+
+<p>
+  <b>Este projeto foi desenvolvido integralmente utilizando a plataforma Arduino Uno, com a integração de seus respectivos componentes eletrônicos, módulos e drivers. O sistema foi programado para controlar e executar uma sequência de acionamentos, permitindo a comunicação entre os componentes e o gerenciamento das diferentes etapas de funcionamento.
+
+A implementação utiliza o Arduino Uno como unidade central de controle, sendo responsável pelo processamento dos comandos e pela coordenação dos dispositivos conectadosa.
+</p>
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/layers.jpg" alt="The Layers panel over Dusk: seven layers, each with its thumbnail (stars, pines, the near and far hills, the sun, its glow and the sky), their blend mode letters and visibility boxes, and the background colour"><br><sub>Layers with blend modes, opacity, alpha lock, clipping masks, masks and groups. Layers past what the GPU holds are kept compressed, so artworks with hundreds of layers open and paint smoothly.</sub></td>
+<td width="50%"><img src="docs/images/colour.jpg" alt="The Colors panel on its Disc tab: a hue ring around a saturation and brightness disc, the current and previous colours, and the Classic, Harmony, Value and Palettes tabs"><br><sub>Colour: disc, classic, harmony, value (with hex) and palettes.</sub></td>
+</tr>
+  <tr>
+<td width="50%"><img src="docs/images/layers.jpg" alt="The Layers panel over Dusk: seven layers, each with its thumbnail (stars, pines, the near and far hills, the sun, its glow and the sky), their blend mode letters and visibility boxes, and the background colour"><br><sub>Layers with blend modes, opacity, alpha lock, clipping masks, masks and groups. Layers past what the GPU holds are kept compressed, so artworks with hundreds of layers open and paint smoothly.</sub></td>
+<td width="50%"><img src="docs/images/colour.jpg" alt="The Colors panel on its Disc tab: a hue ring around a saturation and brightness disc, the current and previous colours, and the Classic, Harmony, Value and Palettes tabs"><br><sub>Colour: disc, classic, harmony, value (with hex) and palettes.</sub></td>
+</tr>
+</table>
+
+## Bibliotecas
+
+| Biblioteca | Componente | Para que serve | Link |
+|---|---|---|---|
+| `Arduino.h` | Arduino Uno | Funções básicas da plataforma | [Acessar](https://github.com/arduino/ArduinoCore-avr) |
+| `SoftwareSerial.h` | DFPlayer Mini | Cria uma porta serial em outros pinos | [Acessar](https://github.com/arduino/ArduinoCore-avr/blob/63092126a406402022f943ac048fa195ed7e944b/libraries/SoftwareSerial/src/SoftwareSerial.h) |
+| `DFRobotDFPlayerMini.h` | DFPlayer Mini | Controla o módulo MP3 | [Acessar](https://github.com/DFRobot/DFRobotDFPlayerMini) |
+| `ChainableLED.h` | Driver P9813 | Controla as cores dos LEDs | [Acessar](https://github.com/pjpmarques/ChainableLED) |
