@@ -82,15 +82,15 @@ A implementação utiliza o Arduino Uno como unidade central de controle, sendo 
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/layers.jpg" alt="The Layers panel over Dusk: seven layers, each with its thumbnail (stars, pines, the near and far hills, the sun, its glow and the sky), their blend mode letters and visibility boxes, and the background colour"><br><sub>foto01</sub></td>
+<td width="50%"><img src="Imagens/Totem.png" ><br><sub>foto01</sub></td>
   
-<td width="50%"><img src="docs/images/colour.jpg" alt="The Colors panel on its Disc tab: a hue ring around a saturation and brightness disc, the current and previous colours, and the Classic, Harmony, Value and Palettes tabs"><br><sub>foto2</sub></td>
+<td width="50%"><img src="Imagens/Totem.png" ><br><sub>foto2</sub></td>
 </tr>
 
   <tr>
-<td width="50%"><img src="docs/images/layers.jpg" alt="The Layers panel over Dusk: seven layers, each with its thumbnail (stars, pines, the near and far hills, the sun, its glow and the sky), their blend mode letters and visibility boxes, and the background colour"><br><sub>foto3</sub></td>
+<td width="50%"><img src="Imagens/Totem.png" ><br><sub>foto3</sub></td>
     
-<td width="50%"><img src="docs/images/colour.jpg" alt="The Colors panel on its Disc tab: a hue ring around a saturation and brightness disc, the current and previous colours, and the Classic, Harmony, Value and Palettes tabs"><br><sub>foto4</sub></td>
+<td width="50%"><img src="Imagens/Totem.png" ><br><sub>foto4</sub></td>
 </tr>
 
 </table>
