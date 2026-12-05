@@ -16,9 +16,10 @@
 
 <p align="center">
   <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
-  <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
-  <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
-  <a href="Objeto de Vozes/Vozes.ino"><img src="Imagens/Icons/Objeto-Vozes.png" height="30"></a>
+  <a href="Objeto instrumental/Piano.ino"><img src="Imagens/Icons/Objeto-Instrumental.png" height="30"></a>
+  <a href="Objeto de Totem/totem.ino"><img src="Imagens/Icons/Objeto de Totem.png" height="30"></a>
+  <a href="Objeto de Luz/ObjLuzes.ino"><img src="Imagens/Icons/Objeto de Luz.png" height="30"></a>
+  <a href="Objeto Trânsito/TransitoNovo.ino"><img src="Imagens/Icons/Objeto de Transito.png" height="30"></a>
 </p>
 
 <p align="center">
@@ -54,14 +55,15 @@ A implementação utiliza o Arduino Uno como unidade central de controle, sendo 
 
 Lista de todos os componentes usados
 
-| Componente | Tipo | Função |
-|---|---|---|
-| Arduino Uno | Placa microcontroladora | Controla e coordena o sistema |
-| LM393 | Módulo sensor de som | Detecta sons, como palmas |
-| DFPlayer Mini | Módulo MP3 | Reproduz os arquivos de áudio |
-| P9813 | Driver RGB | Controla as cores da iluminação |
-| RF-5050-2m-USB-5V | Fita LED RGB (2 m, 5 V) | Produz a resposta luminosa |
-| Switch Blue | Botão mecânico | Entrada acionada pelo usurario |
+| Quantidade | Componente | Tipo | Função |
+|---|---|---|---|
+| 06 | Arduino Uno | Placa microcontroladora | Controla e coordena o sistema |
+| 01 | LM393 | Módulo sensor de som | Detecta sons, como palmas |
+| 03 | DFPlayer Mini | Módulo MP3 | Reproduz os arquivos de áudio |
+| 03 | P9813 | Driver RGB | Controla as cores da iluminação |
+| 03 | RF-5050-2m-USB-5V | Fita LED RGB (2 m, 5 V) | Produz a resposta luminosa |
+| 05 | Switch Blue | Botão mecânico | Entrada acionada pelo usurario |
+| 02 | Hc-sr04 | Sensor Ultrassônico De Distância | Medição da distancia por ondas sonoras |
 
 <sub>A brush made from another app's file keeps its look as closely as ProCraft's engine allows; a plugin engine draws it the way that app does. Plugins are off until you turn them on in Prefs › Plugins.</sub>
 
