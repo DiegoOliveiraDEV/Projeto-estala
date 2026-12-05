@@ -95,7 +95,7 @@ A implementação utiliza o Arduino Uno como unidade central de controle, sendo 
 
 </table>
 
-## Bibliotecas
+## Bibliotecas Utilizadas 
 
 | Biblioteca | Componente | Para que serve | Link |
 |---|---|---|---|
